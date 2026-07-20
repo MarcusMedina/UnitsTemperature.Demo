@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="MarcusMedina.Units.Temperature" Version="0.1.0" />
+    <PackageReference Include="MarcusMedina.Units.Temperature" Version="0.1.1" />
   </ItemGroup>
 
 </Project>
