@@ -3,6 +3,9 @@ using MarcusMedina.Units.Temperature.US;
 using MarcusMedina.Units.Temperature.Historical;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
+Console.WriteLine("MarcusMedina.Units.Temperature: strongly typed temperature unit conversion for .NET.");
+Console.WriteLine("This demo shows conversion across metric, US customary and historical scales.");
+Console.WriteLine();
 Divider("Units.Temperature Demo – Temperature conversion, made fluent");
 
 Divider("Metric & US");
